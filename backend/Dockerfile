@@ -1,5 +1,5 @@
 # Base images by digest: a tag can be moved to other contents. Update the digest with the tag.
-FROM python:3.13-slim@sha256:3dd7cc108ec1493442514f5c2a871af6af0ec31d768ff6e378a93340c3b3db5f AS base
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS base
 
 # git: uv fetches skillspector from GitHub, and skillspector clones Git scan targets.
 # Every locked dependency ships prebuilt wheels, so no compiler toolchain is needed.
